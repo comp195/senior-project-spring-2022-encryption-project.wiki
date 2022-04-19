@@ -8,31 +8,36 @@ These were completed tasks:
 * Print result/message
 * Paste function
 * Cut Function
-* Ceaser Cipher version 1
+* Caesar Cipher version 1
+* Update password generator
+* Caesar Cipher text version 
+* Caesar Cipher File version
 # Activities Behind Schedule
-* Key number option 
+* Fix Caesar Cipher Text / File version
+* Save data feature
 * Complete Paste function
-* Complete Ceaser Cipher function
+* Complete Ceaser Cipher file function
+* Debug
+* Complete Caesar Cipher text function
+* Save feature 
 # Specify Tasks to be Completed for Next Snapshot
-* Password valuation for Generate password tab 
+* Fix Caesar Cipher Text / File version
+* Save data feature
+* Complete Paste function
+* Complete Ceaser Cipher file function
+* Debug
+* Complete Caesar Cipher text function
 * Paste function Fix
 * Cut Function Fix
+* Save Feature
 # List of challenges on the project 
-(Ceaser Cipher)The Algorithm of decryption needs to be reversed the encrypted text to the original text with the given key by no mistake. The problem needs to solve in order to encrypt the whole file. The algorithm needs to improve for encryption functions that will be harder to decrypt. Also, it makes the decryption algorithm harder to solve. The encryption function needs to encrypt space to a special key to make the text harder to decrypt. 
+(Ceaser Cipher)Create two different types of Cipher (encrypt file & encrypt text) with the same module. However, there are two modules (cryptography and 
+BAse64). Still need to test which one will be more efficient.
+Another issue is to figure out the logic or the method that is friendly use for the user.
 
-(Button function) The paste function needs to be fixed. It can only paste function can only process in the application. 
+(Button function) The paste function needs to be fixed. It can only paste function can only process in the application. Save feature need to be searched to figure out ASAP in order to keep the project up to date. 
 
-(Password check) The code is based on Tkinter are some how the code is read upward. The problem need help from a python learner. 
-
-# Result test 
-Encryption:
-
-![image](https://user-images.githubusercontent.com/61862593/161483845-5dfbdab1-f8e0-4cba-8642-8c5e2634bd4a.png)
-
-Decryption:
-
-![image](https://user-images.githubusercontent.com/61862593/161483933-f88cd5aa-cc54-46b5-887d-8f510d0b67c9.png)
-
+(Bug) The code is based on Tkinter are somehow the code is read upward. The problem need help from a python learner. 
 
 #Project Plan
 
